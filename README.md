@@ -1,4 +1,4 @@
-# Mundial Circular Maze
+# Sundial Circular Maze
 
 Polar (circular) maze generator + BFS shortest-path solver with a Doom-style first-person raycaster and live minimap.
 
